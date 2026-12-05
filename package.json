@@ -1,0 +1,9 @@
+{
+  "name": "backend-js-support",
+  "version": "1.0.0",
+  "description": "Backend Node.js sederhana untuk latihan IT Support dan GitHub",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
